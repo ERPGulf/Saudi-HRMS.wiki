@@ -3,6 +3,7 @@ Hello community
 We are building a Frappe App ( MIT ) , that will run on Frappe HRMS. Following are the features we are planning to build. Suggestions for any additional features or feature changes are welcome.  
 
 1- Visa and RP-related fields.
+
 2- Driving license, Gate pass etc
 3- Family status, Family visa, school fees etc.
 4- Yearly vacation, vacation salary, Yearly ticket, etc
