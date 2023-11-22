@@ -59,7 +59,8 @@ He is entitled to 20.42 of salary
 
 This method is basically finding Total entitled days for encashment by reducing total leaves taken from 365. 
 
-Let me explain, if John joined on Apr-1-2022 , and he completes one year on March-31-2023. Assume he never took any leave. In that case he received 21 days salary after March-31-2023.
+Let me explain, if John joined on Apr-1-2022 , and he completes one year on March-31-2023. Assume he never took any leave. In that case he received 21 days salary after March-31-2023.  ( Formual applies here like this  (21/365) * (365-0)  = 21  ) 
+
 
 If he took leave of 10 days ( assume from Nov-1 to Nov-10 ) , his entitlement still starts on March-31-2023. But on that day he workied only for 355 days ( he took 10 days leave ) . So he is entitled for 20.42 days of encashment only.
 
