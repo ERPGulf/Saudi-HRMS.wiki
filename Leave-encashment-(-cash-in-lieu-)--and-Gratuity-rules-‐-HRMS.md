@@ -70,7 +70,7 @@ TED = (21/365) * ( 365-21 ) = 19.85
 
 Yet, in Another case, he took 50 days of leave during the year. The formula will be like
 TED  = YLE/365*(365-TLT)
-TED = (21/365) * ( 365-50 ) = 18.60 
+TED = (21/365) * ( 365-50 ) = 18.12
 
 ( to make it in context, he lost his salary of 50 days as his leave was without salary, and got 18.60 days of salary as leave encashment )
 
