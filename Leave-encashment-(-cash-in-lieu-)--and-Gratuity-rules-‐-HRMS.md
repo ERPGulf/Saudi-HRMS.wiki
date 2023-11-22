@@ -33,17 +33,23 @@ It varies from country to country, and often companies to company.  I will try t
 
 **3- What difference between calendar days and working days?**
 
-Calendar days will be calculated continuously. For example, if an employee takes leave from Apr 1-30 and if 5 days of Eid-al-fitr holdays fall in the same month, he still took 30 days of leave.
+Calendar days will be calculated continuously. For example, if an employee takes leave from Apr 1-30 and if 5 days of Eid-al-fitr holidays fall in the same month, he still took 30 days of leave.
 
-Working days will be calculated avoiding leaves in between. For example, if an employee takes leave from Apr 1-30 and if 5 days of Eid-al-fitr holidays fall in the same month, he took 25 days of leaves only
+Working days will be calculated avoiding leaves in between. For example, if an employee takes leave from Apr 1-30 and if 5 days of Eid-al-fitr holidays fall in the same month, he took 25 days of leave only
 
 **4- How is the calculation of leave encashment **
+
+( Two important things we have to consider here is that.
+1- Leave encashment time is always calculated after 365 days of joining, Regardless how many leaves he has taken during that period.
+2- Leave encashment days are not calculated for 365 days. It is proportionately reduced if has taken leaves during that period. LIke if he is entitled 21 days leave for whole year, and he taken half of the year  leaves during that period, his encashment will be reduced to 10.5 days ) 
+
+Here is the forumla.
 
 TED=  (YLE/365) ×(365−TLT)
 
 YLE- Yearly leave entitlement per year ( 21, 28 or 30 )
 TLT - Total leave taken
-TED - Entiled days after considering the leaves he is taken during the year.
+TED - Entiled days after considering the leaves he has taken during the year.
 
 Example:
 Assume LE is 21 and LT is 10 . 
@@ -57,13 +63,17 @@ Let me explain, if John joined on Apr-1-2022 , and he completes one year on Marc
 
 If he took leave of 10 days ( assume from Nov-1 to Nov-10 ) , his entitlement still starts on March-31-2023. But on that day he workied only for 355 days ( he took 10 days leave ) . So he is entitled for 20.42 days of encashment only.
 
-Another case, he took 21 days leave during the year. Formula will be like
+In another case, he took 21 days of leave during the year. The formula will be like
 TED  = YLE/365*(365-TLT)
 TED = (21/365) * ( 365-21 ) = 19.85 
 
-( to make it in context, he lost salary of 21 days as his leave was without salary, and got 19.85 days of salary. Approximately, what he lost on salary , got it back from encashment. You can say, 21 days leave with salary )
+Yet, in Another case, he took 50 days of leave during the year. The formula will be like
+TED  = YLE/365*(365-TLT)
+TED = (21/365) * ( 365-50 ) = 18.60 
 
- 
+( to make it in context, he lost his salary of 50 days as his leave was without salary, and got 18.60 days of salary as leave encashment )
+
+( Will be updated for gratuity and other leave types.)  
 
 
 
